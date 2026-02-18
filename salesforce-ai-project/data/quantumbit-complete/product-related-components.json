@@ -1,0 +1,231 @@
+{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqRMAU"
+        },
+        "Id": "0dSWs000000lMqRMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJATSIA5",
+        "ProductComponentGroupId": "0y7Ws0000009ZoJIAU",
+        "Sequence": 5,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 1,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": true,
+        "IsQuantityEditable": true
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqSMAU"
+        },
+        "Id": "0dSWs000000lMqSMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJAUZIA5",
+        "ProductComponentGroupId": "0y7Ws0000009ZoIIAU",
+        "Sequence": 10,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 1,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": true,
+        "IsQuantityEditable": true
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqPMAU"
+        },
+        "Id": "0dSWs000000lMqPMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJATlIAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoMIAU",
+        "Sequence": 10,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 1,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": false,
+        "IsQuantityEditable": false
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqMMAU"
+        },
+        "Id": "0dSWs000000lMqMMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJATgIAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoKIAU",
+        "Sequence": 10,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 250,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": true,
+        "IsQuantityEditable": true
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqIMAU"
+        },
+        "Id": "0dSWs000000lMqIMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJASzIAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoIIAU",
+        "Sequence": 20,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 1,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": false,
+        "IsQuantityEditable": true
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqNMAU"
+        },
+        "Id": "0dSWs000000lMqNMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJAThIAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoKIAU",
+        "Sequence": 20,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 1,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": false,
+        "IsQuantityEditable": false
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqQMAU"
+        },
+        "Id": "0dSWs000000lMqQMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJATmIAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoMIAU",
+        "Sequence": 20,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 1,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": false,
+        "IsQuantityEditable": false
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqUMAU"
+        },
+        "Id": "0dSWs000000lMqUMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJAUbIAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoJIAU",
+        "Sequence": 30,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 5,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": false,
+        "IsQuantityEditable": true
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqOMAU"
+        },
+        "Id": "0dSWs000000lMqOMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJATkIAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoLIAU",
+        "Sequence": 40,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 1,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": false,
+        "IsQuantityEditable": false
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqTMAU"
+        },
+        "Id": "0dSWs000000lMqTMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJAUaIAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoJIAU",
+        "Sequence": 40,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 5,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": false,
+        "IsQuantityEditable": true
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqLMAU"
+        },
+        "Id": "0dSWs000000lMqLMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJAT9IAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoKIAU",
+        "Sequence": 50,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 1,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": false,
+        "IsQuantityEditable": false
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqKMAU"
+        },
+        "Id": "0dSWs000000lMqKMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJAT5IAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoJIAU",
+        "Sequence": 60,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 25,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": false,
+        "IsQuantityEditable": true
+      },
+      {
+        "attributes": {
+          "type": "ProductRelatedComponent",
+          "url": "/services/data/v66.0/sobjects/ProductRelatedComponent/0dSWs000000lMqJMAU"
+        },
+        "Id": "0dSWs000000lMqJMAU",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ChildProductId": "01tWs00000CJAT4IAP",
+        "ProductComponentGroupId": "0y7Ws0000009ZoIIAU",
+        "Sequence": 70,
+        "MinQuantity": null,
+        "MaxQuantity": null,
+        "Quantity": 100,
+        "IsComponentRequired": false,
+        "IsDefaultComponent": true,
+        "IsQuantityEditable": true
+      }
+    ],
+    "totalSize": 13,
+    "done": true
+  },
+  "warnings": []
+}

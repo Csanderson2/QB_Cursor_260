@@ -1,0 +1,647 @@
+=== Extracted text – ENGLISH TRANSLATION (slide by slide) ===
+
+--- Slide 1 ---
+Agentforce Revenue Management
+Feature Overview
+Revenue Management Intelligence
+Salesforce Japan Co., Ltd.
+
+Last updated: December 22, 2025
+
+--- Slide 2 ---
+
+--- Slide 3 ---
+Agenda
+Overview
+Explanation of each evaluation metric
+Pricing analysis
+Subscription analysis
+Order analysis
+Billing analysis
+How to check calculation formulas
+Permission sets and licenses
+
+--- Slide 4 ---
+Overview
+
+--- Slide 5 ---
+Revenue Management Intelligence
+Better decisions through practical, visual insights across the entire revenue lifecycle
+Optimize subscription business performance
+Track subscription trends, grow subscription revenue, and prioritize renewal opportunities
+Streamline order processing
+Identify and address order fulfillment bottlenecks with real-time insights to reduce rework and shorten delivery times
+Strengthen billing visibility
+Quickly understand outstanding balances, invoices, and payment status to accelerate cash collection
+Enable fine-tuning of pricing strategy
+Centrally access real-time insights to support more effective pricing
+
+--- Slide 6 ---
+Revenue Management Intelligence
+Four types of dashboards provided
+Help Document
+Included in RCA
+Included in RCA
+Included in RCA and RCB
+Included in RCA
+Subscription
+Revenue analysis
+Billing analysis
+Order analysis
+Pricing analysis
+Access real-time insights in one place to support smarter pricing
+Track subscription trends and prioritize subscription revenue growth and renewal opportunities
+Quickly understand outstanding balances, invoices, and payment status to accelerate cash collection
+Identify and address bottlenecks with real-time insights to reduce loss and shorten delivery times
+RCA: Revenue Cloud Advanced license
+RCB: Revenue Cloud Billing license
+Revenue
+Cost
+Margin
+Margin rate
+MRR
+ARR
+New/renewal count
+Renewal rate
+Churn rate
+Account insights
+Metrics by country/industry
+Metrics by product
+Metrics by account
+Order count
+Orders with fulfillment failures
+Overdue orders
+Task/milestone status
+Average completion time
+ARR
+MRR
+Total revenue
+Revenue trend
+Invoice count
+Invoice processing failure count
+Draft invoice count
+Average invoice aging (days)
+
+--- Slide 7 ---
+Explanation of each evaluation metric
+
+--- Slide 8 ---
+Pricing analysis
+
+--- Slide 9 ---
+Pricing analysis:
+Overview
+Overview Summary
+Help Document
+①
+Current period revenue:
+Total revenue from transactions in the selected period
+②
+Current period cost:
+Total cost incurred to deliver products or services
+③
+Current period margin:
+Current period revenue minus current period cost
+④ Current period margin rate:
+(Current period margin / Current period revenue) × 100
+⑤ Distribution by country (revenue/cost/margin/margin rate):
+Revenue/cost/margin/margin rate by account country
+⑥ Distribution by industry (revenue/cost/margin/margin rate):
+Revenue/cost/margin/margin rate by account industry
+⑦ Customer segment distribution (revenue/cost/margin/margin rate):
+Segment customers by each metric and classify by contribution (e.g., 20 customers contributing 0–5% of revenue)
+⑧ Product segment distribution (revenue/cost/margin/margin rate):
+Segment products by each metric and classify by contribution (e.g., 5 products contributing 0–5% of revenue)
+
+--- Slide 10 ---
+Revenue aggregation rules
+One-time products: [Net unit price × quantity]; subscription products: [Monthly recurring revenue] is aggregated
+Branch by product selling model
+OneTime: one-time
+Otherwise: term-defined [TermDefined], evergreen [Evergreen]
+One-time
+[Order product] [Net unit price] × [Quantity]
+Term-defined or evergreen
+[Fulfilled product state period] [Monthly recurring revenue]
+
+--- Slide 11 ---
+Cost aggregation rules for term-defined or evergreen
+Uses cost registered on order product; if order product has no cost, uses cost from cost book entry
+[Fulfilled product state period] [Monthly recurring revenue]
+[Order product]
+[Net unit price] × [Quantity]
+×
+[Unit cost] × [Fulfilled product state period] [Quantity]
+One-time
+[Unit cost] × [Quantity]
+Branch by product selling model
+OneTime: one-time
+Otherwise: term-defined [TermDefined], evergreen [Evergreen]
+Unit cost
+[Order product] [Unit cost]
+If order product unit cost is null, use [Cost book entry] [Cost]
+
+--- Slide 12 ---
+Pricing analysis:
+Revenue and margin forecast
+Revenue and Margin
+Help Document
+①
+Revenue forecast:
+Future revenue forecast based on current pricing. Calculated from past revenue trends and price adjustments
+②
+Cost forecast:
+Forecasted cost for delivering products/services in future periods. Calculated from past cost trends and forecasted quantity
+③ Margin forecast:
+Revenue forecast minus cost forecast
+④ Margin rate forecast:
+(Margin forecast / Revenue forecast) × 100
+
+--- Slide 13 ---
+Pricing analysis:
+Customer analysis
+Customer Performance Analysis
+Help Document
+①
+Top-contributing customers (revenue/cost/margin/margin rate):
+For each metric selected in the tab, shows each account’s share (contribution) when the total is 100%, in descending order
+②
+Table of top-contributing customers with quantities:
+In addition to the metric contribution in ①, shows actual values (revenue/cost/margin/margin rate) in table form
+③
+Trend by product/customer (revenue/cost/margin/margin rate):
+For each metric selected in the tab, shows product/account values by intensity (color)
+
+--- Slide 14 ---
+Pricing analysis:
+Product analysis
+Product Performance Analysis
+Help Document
+①
+Product category analysis (revenue/cost/margin/margin rate):
+For each metric selected in the tab, aggregates totals by category (that contains the product)
+②
+Product analysis (revenue/cost/margin/margin rate):
+For each metric selected in the tab, aggregates totals by product
+③
+Discount rate by product:
+Aggregates discount rates set on quote line items/order products by product
+
+--- Slide 15 ---
+Pricing analysis:
+Price, volume, and mix analysis
+Price Volume Mix (PVM) Analysis
+Help Document
+①
+Prior period revenue:
+Total product revenue in the prior period
+②
+Price increase:
+Impact of price increases on revenue in the selected period
+[(New price - Old price) × Quantity sold]
+③
+Price decrease:
+Impact of price decreases on revenue in the selected period
+[(Old price - New price) × Quantity sold]
+④
+Quantity increase:
+Increase in quantity sold vs. prior period
+[Prior period quantity sold - Current quantity sold]
+⑤
+Quantity decrease:
+Decrease in quantity sold vs. prior period
+[Current quantity sold - Prior period quantity sold]
+⑥
+Mix:
+Impact of product mix changes on total revenue and profitability
+[Product mix change × Average margin]
+⑦
+Current revenue:
+Total revenue from selected product line items in the selected period
+
+--- Slide 16 ---
+Pricing analysis:
+Price waterfall
+Price Waterfall
+Help Document
+①
+List price:
+Standard price (list price) set on the product
+②
+Discount:
+Discount applied from list price [List price - Net price]
+③
+Net price:
+Final transaction price after all discounts [List price - Discount]
+④
+Product cost:
+Cost to produce or deliver the product or service
+⑤
+Pocket margin:
+Profit remaining after subtracting product cost from net price [Net price - Product cost]
+
+--- Slide 17 ---
+Pricing analysis:
+Price vs. volume trend
+Price vs Volume Trend
+Help Document
+①
+Average price:
+Average selling price per unit under the selected conditions [Total revenue / Total quantity sold]
+②
+Total quantity sold:
+Total quantity under the selected conditions
+③
+Average margin rate:
+Average profit margin on products sold [((Average price - Average cost) / Average price) × 100]
+④
+Average cost:
+Average cost of goods sold [Total cost / Total quantity sold]
+⑤
+Average order size:
+Average quantity per order [Total quantity sold / Order count]
+⑥
+Average discount:
+Average discount rate applied per unit [(List price - Net price) ÷ List price × 100 (average)]
+⑦
+Total revenue:
+Total revenue under the selected conditions [Net price × Quantity sold (sum)]
+
+--- Slide 18 ---
+Subscription analysis
+
+--- Slide 19 ---
+Subscription analysis:
+Overview
+QOCAL Overview
+Help Document
+①
+Monthly recurring revenue (MRR):
+Total recurring revenue generated monthly from active subscriptions
+[Aggregated by start/end date of fulfilled product state period MRR]
+②
+Active subscriptions:
+Total number of active subscriptions generating revenue
+[Unique count of fulfilled products where fulfilled product period MRR > 0]
+③
+Committed revenue:
+Total revenue recognized from subscriptions in a given period
+④
+New subscriptions:
+Number of new subscriptions started within the last 90 days
+⑤
+Renewal count:
+Number of subscriptions renewed in the selected period
+⑥
+Top sales reps:
+Ranking of sales reps by MRR of active subscriptions
+⑦
+Subscription growth trend:
+Month-over-month growth in subscription revenue
+⑧
+Subscription details:
+Detailed list of active subscriptions
+
+--- Slide 20 ---
+Subscription analysis:
+Renewals and churn (1/3)
+QOCAL Renewals and Churn
+Help Document
+①
+Customer renewal rate:
+Percentage of customers who renewed their subscription in the selected period
+②
+Customer churn rate:
+Percentage of customers who did not renew their subscription in the selected period
+③
+Subscription churn rate:
+Percentage of subscriptions that were not renewed or were cancelled in the selected period
+④
+Upcoming renewals:
+List of subscriptions with renewal due within the next 90 days (excluding those scheduled for churn)
+Continued on next page
+
+--- Slide 21 ---
+Subscription analysis:
+Renewals and churn (2/3)
+QOCAL Renewals and Churn - Account
+①
+②
+③
+④
+⑤
+⑥
+⑦
+⑧
+①
+Total customer count:
+Total number of unique accounts with active or past subscriptions
+②
+New customer count:
+Accounts that contracted for the first time in the selected period
+③
+Renewed customer count:
+Accounts that renewed in the selected period
+④
+Churned customer count:
+Accounts that did not renew or churned in the selected period
+⑤
+Total customer count trend:
+Month-over-month trend in total customer count
+⑥
+Top customers:
+Accounts with the largest change in subscription revenue in the selected period
+⑦
+New customer count trend:
+Month-over-month trend in new customer count
+⑧
+Churned customer count trend:
+Month-over-month trend in churned customer count
+⑨
+Renewed customer count trend:
+Month-over-month trend in renewed customer count
+Help Document
+⑨
+
+--- Slide 22 ---
+Subscription analysis:
+Renewals and churn (3/3)
+QOCAL Renewals and Churn - Product
+Paste image width 9.0
+① Total product count:
+Number of products using a subscription selling model (term-defined or evergreen)
+② New product count:
+Products created in the selected period with at least one subscription contract
+③ Renewed product count:
+Products renewed in the selected period
+④ Churned product count:
+Products not renewed or churned in the selected period
+⑤ Total product count trend:
+Month-over-month trend in total product count
+⑥ Top products:
+Products with the largest change in subscription revenue in the selected period
+⑦ New product count trend:
+Month-over-month trend in new product count
+⑧ Churned product count trend:
+Month-over-month trend in churned product count
+⑨ Renewed product count trend:
+Month-over-month trend in renewed product count
+Help Document
+
+--- Slide 23 ---
+Order analysis
+
+--- Slide 24 ---
+Order analysis:
+Order fulfillment analysis (1/2)
+Order
+Help Document
+①
+Total order count:
+Total number of processed orders in the selected period
+[Order orchestration plan is not null]
+②
+Failed orders:
+Orders that encountered a fatal error during fulfillment
+[Fulfillment step status is "Fatal failure"]
+③
+At-risk orders:
+Orders with fulfillment steps at risk of missing SLA/delivery date
+[Fulfillment step risk status is "Overdue"]
+④
+Order fulfillment status:
+Fulfillment plan progress for the order
+[Order orchestration submission status classification]
+⑤
+Task status:
+Classification of fulfillment step status
+⑥
+Order fulfillment milestones:
+Number of fulfillment step definitions associated with the order
+
+--- Slide 25 ---
+Order analysis:
+Order fulfillment analysis (2/2)
+Order Details (Embedded)
+Paste image width 9.0
+①
+Total task count:
+Total number of fulfillment steps across all orders in the selected period
+②
+Failed tasks:
+Fulfillment steps that failed during execution
+[Fulfillment step status is "Fatal failure"]
+③
+At-risk tasks:
+Fulfillment steps at risk of missing SLA/delivery date
+[Fulfillment step risk status is "Overdue"]
+Help Document
+
+--- Slide 26 ---
+Billing analysis
+
+--- Slide 27 ---
+Billing analysis:
+Overview (1/3)
+Billing Insights (Overview)
+Help Document
+① Annual recurring revenue (ARR):
+Sum of annual recurring revenue across all accounts
+②
+Total revenue:
+Sum of amounts on all invoices
+③
+Monthly recurring revenue (MRR):
+Total recurring revenue generated monthly from active subscriptions
+[Billing schedule amount converted to monthly]
+④ Net receivables:
+Total billed amount minus adjustments (e.g., credit memos)
+⑤
+Invoice count created:
+Number of invoices issued in the selected period
+⑥
+Account count:
+Number of active billable accounts in the selected period
+⑦
+Renewal rate:
+Percentage of customers who renew their subscription
+[(Renewal count ÷ Total customers) × 100]
+⑧
+Monthly customer trend:
+Top customers by MRR in the selected period
+Continued on next page
+
+--- Slide 28 ---
+Billing analysis:
+Overview (2/3)
+Billing Insights - Amount Overdue / MRR Changes
+①
+②
+③
+④
+■Amount Overdue
+①
+Revenue trend:
+Shows total revenue by month
+②
+Customer trend:
+Number of active billable accounts by month
+■MRR Changes
+③ MRR change:
+Month-over-month change in total MRR
+④ Factors affecting MRR:
+Aggregated by MRR driver
+[Aggregated by billing schedule category]
+Help Document
+
+--- Slide 29 ---
+Billing analysis:
+Overview (3/3)
+Billing Insights - Unbilled Orders / Net Billed
+①
+②
+③
+④
+■Unbilled Orders
+① Expected revenue from unbilled orders:
+Total revenue from unbilled orders by order status
+② Count of unbilled orders:
+Count of unbilled orders by order status
+■Net Billed
+③ Recurring revenue:
+Monthly total of subscription revenue
+④ Non-recurring revenue:
+Monthly total of one-time product revenue
+Help Document
+
+--- Slide 30 ---
+Billing analysis:
+Invoices (1/3)
+Billing Insights (Invoices)
+Help Document
+①
+Invoices settled:
+Total number of paid or completed invoices
+[Invoice settlement status is "Settled"]
+②
+Invoice count created:
+Number of invoices issued in the selected period
+③
+Failed invoice batch runs:
+Number of invoice batch runs that failed with errors
+④
+Draft invoice count:
+Number of draft invoices issued in the selected period
+[Invoice status is "Draft"]
+⑤
+Failed invoices:
+Number of invoices that ended in error (e.g., system errors)
+[Invoice status is "Error"]
+⑥
+Revenue transaction error log count:
+Number of revenue transaction error logs that occurred during invoice batch runs
+Continued on next page
+
+--- Slide 31 ---
+Billing analysis:
+Invoices (2/3)
+Billing Insights (Invoices) - Invoice Health Insights
+Help Document
+①
+Invoice batch run failure rate:
+Error rate of invoice batch runs
+②
+Average invoice aging (days):
+Average days invoices remain unpaid
+[Total unpaid days for all invoices ÷ Total invoice count]
+③
+Tax calculation error count:
+Number of errors in tax calculation
+[Revenue transaction error log category contains "Tax"]
+④
+Invoice pipeline:
+Total count of invoices by status
+⑤
+Overdue invoice count:
+Count of invoices past due, by days overdue
+Critical: >90 days
+Important: 60–90 days
+At Risk: 30–60 days
+On Track: <30 days
+⑥
+Invoice error causes:
+Count by revenue transaction error log category
+⑦
+Credit memo status:
+Classification of posted credit memo status
+
+--- Slide 32 ---
+Billing analysis:
+Invoices (3/3)
+Billing Insights (Invoices) - Invoice Runs Metrics
+①
+Average invoice batch run execution time:
+Average execution time (minutes) of invoice batch runs
+②
+Average invoice count per batch run:
+Average number of invoices created per invoice batch run
+③
+Invoice batch run success rate:
+Success rate of invoice batch runs
+④
+Invoice document generation failure rate:
+Failure rate of invoice document generation
+Help Document
+
+--- Slide 33 ---
+How to check calculation formulas
+
+--- Slide 34 ---
+How to check calculation formulas (1/2)
+Select action for the target metric
+Check the metric value
+① Hover over the metric to check on the dashboard; a [▼] icon appears—click it to show actions
+②
+Select [Show metric information]
+The metric description is displayed
+① Note the name shown in [Metric value] for use in the next step
+② Click [Edit metric]
+①
+②
+①
+②
+
+--- Slide 35 ---
+How to check calculation formulas (2/2)
+Search by metric name
+Formula is displayed
+① Search with the metric name shown on the previous screen (excluding underscores)
+② Click the displayed item
+Formula is displayed
+①
+②
+
+--- Slide 36 ---
+Permission sets and licenses
+
+--- Slide 37 ---
+Revenue Management Intelligence:
+Permission sets and licenses
+Help Document
+User type
+Permission set
+Permission set license
+Dashboard installation
+Data Cloud Architect
+Data Cloud
+Data pipeline base user
+Data Pipelines Base User
+Dashboard usage
+Tableau Next Limited Consumer
+Tableau Next Limited Consumer
+Permission set
+License
+Use of this feature requires the organization to have Data Cloud licenses.
+Use of this feature consumes Data Services credits.
+
+--- Slide 38 ---

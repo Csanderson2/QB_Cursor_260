@@ -1,0 +1,24 @@
+{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJATPIA5"
+        },
+        "Id": "01tWs00000CJATPIA5",
+        "Name": "Account Management",
+        "ProductCode": "QB-COMPLETE",
+        "Description": "Product and service names from source material. Source: https://www.vermeergp.com/",
+        "IsActive": true,
+        "IsArchived": false,
+        "CreatedDate": "2026-01-29T16:35:43.000+0000",
+        "LastModifiedDate": "2026-02-01T04:19:01.000+0000"
+      }
+    ],
+    "totalSize": 1,
+    "done": true
+  },
+  "warnings": []
+}

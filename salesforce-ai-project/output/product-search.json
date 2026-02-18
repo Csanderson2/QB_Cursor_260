@@ -1,0 +1,140 @@
+{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAUjIAP"
+        },
+        "Id": "01tWs00000CJAUjIAP",
+        "Name": "Additional API - Provision & Activation Service",
+        "ProductCode": "QB-DRO-AAPI",
+        "Description": null
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAT0IAP"
+        },
+        "Id": "01tWs00000CJAT0IAP",
+        "Name": "Additional API Flex (100M)",
+        "ProductCode": "QB-API-FLEX",
+        "Description": "API instances remain under management until they are deleted. Instances of API Manager are aggregated using a Max Concurrent model. The usage for a month is the highest number of APIs Managed in a single given hour during a month."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAT1IAP"
+        },
+        "Id": "01tWs00000CJAT1IAP",
+        "Name": "Additional API Gov",
+        "ProductCode": "QB-API-GOVT",
+        "Description": "API instances remain under management until they are deleted. Instances of API Manager are aggregated using a Max Concurrent model. The usage for a month is the highest number of APIs Managed in a single given hour during a month."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAT2IAP"
+        },
+        "Id": "01tWs00000CJAT2IAP",
+        "Name": "Additional API Pre-Prod",
+        "ProductCode": "QB-API-PREP",
+        "Description": "API instances remain under management until they are deleted. Instances of API Manager are aggregated using a Max Concurrent model. The usage for a month is the highest number of APIs Managed in a single given hour during a month."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAT3IAP"
+        },
+        "Id": "01tWs00000CJAT3IAP",
+        "Name": "Additional API Prod",
+        "ProductCode": "QB-API-PROD",
+        "Description": "API instances remain under management until they are deleted. Instances of API Manager are aggregated using a Max Concurrent model. The usage for a month is the highest number of APIs Managed in a single given hour during a month."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAUrIAP"
+        },
+        "Id": "01tWs00000CJAUrIAP",
+        "Name": "Additional Automation QB Credits - Provisioning & Activation Service",
+        "ProductCode": "QB-DRO-AAQBC",
+        "Description": null
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAUfIAP"
+        },
+        "Id": "01tWs00000CJAUfIAP",
+        "Name": "Additional Data Throughput",
+        "ProductCode": "QB-DAT-THPT",
+        "Description": "Data throughput counts when the deployed application transfers data to execute its business logic, including but not limited to internal operational network traffic for monitoring, logs, and health checks. Data throughput is aggregated as a sum of all bytes during a month."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAUxIAP"
+        },
+        "Id": "01tWs00000CJAUxIAP",
+        "Name": "Additional Flows - Provisioning & Activation Service",
+        "ProductCode": "QB-DRO-AACR",
+        "Description": null
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAVKIA5"
+        },
+        "Id": "01tWs00000CJAVKIA5",
+        "Name": "Additional Flows - QB Enterprise",
+        "ProductCode": "QB-FLO-ENTR",
+        "Description": "QuantumBit apps process messages and other parts of QB events through components, connectors, and modules that are set up within the scope of Flow and Subflow components within an app."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAVmIAP"
+        },
+        "Id": "01tWs00000CJAVmIAP",
+        "Name": "Additional Flows - QB Starter - Provisioning & Activation Service",
+        "ProductCode": "QB-DRO-AFBQ",
+        "Description": null
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAVTIA5"
+        },
+        "Id": "01tWs00000CJAVTIA5",
+        "Name": "Additional Messages - QB Enterprise",
+        "ProductCode": "QB-MSG-ENTR",
+        "Description": "QB Sync is a multi-tenant, cloud-based message queuing service for exchanging data asynchronously between your applications. The QB sync messaging broker enables applications to communicate by publishing a QB message to a queue so that another app can consume the message."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAUzIAP"
+        },
+        "Id": "01tWs00000CJAUzIAP",
+        "Name": "Additional Messages QB Starter - Provisioning & Activation Service",
+        "ProductCode": "QB-DRO-AM",
+        "Description": null
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJATRIA5"
+        },
+        "Id": "01tWs00000CJATRIA5",
+        "Name": "Additional QB DataGraph (500M)",
+        "ProductCode": "QB-DAT-GRPH",
+        "Description": "With QuantumBit DataGraph, you can reuse multiple APIs in a single request. Enterprise architects can easily unify APIs into one data service — all without writing more code. Developers can consume multiple APIs from the data service in a single GraphQL request."
+      }
+    ],
+    "totalSize": 13,
+    "done": true
+  },
+  "warnings": []
+}

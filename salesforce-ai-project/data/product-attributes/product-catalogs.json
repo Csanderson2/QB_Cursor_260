@@ -1,0 +1,19 @@
+{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "ProductCatalog",
+          "url": "/services/data/v66.0/sobjects/ProductCatalog/0ZSWs000000pnGPOAY"
+        },
+        "Id": "0ZSWs000000pnGPOAY",
+        "Name": "QuantumBit Software",
+        "Code": "CAT-QB-SFT"
+      }
+    ],
+    "totalSize": 1,
+    "done": true
+  },
+  "warnings": []
+}

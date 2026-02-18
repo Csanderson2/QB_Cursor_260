@@ -1,0 +1,85 @@
+{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "ProductComponentGroup",
+          "url": "/services/data/v66.0/sobjects/ProductComponentGroup/0y7Ws0000009ZoIIAU"
+        },
+        "Id": "0y7Ws0000009ZoIIAU",
+        "Name": "Account Management",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ParentGroupId": null,
+        "MinBundleComponents": null,
+        "MaxBundleComponents": null,
+        "Sequence": 10,
+        "Code": "PCG-QB-SOFTWARE",
+        "Description": "Product and service group. Source: https://www.vermeergp.com/"
+      },
+      {
+        "attributes": {
+          "type": "ProductComponentGroup",
+          "url": "/services/data/v66.0/sobjects/ProductComponentGroup/0y7Ws0000009ZoJIAU"
+        },
+        "Id": "0y7Ws0000009ZoJIAU",
+        "Name": "Business Solutions",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ParentGroupId": null,
+        "MinBundleComponents": null,
+        "MaxBundleComponents": null,
+        "Sequence": 15,
+        "Code": "QB-PCG-USAGE",
+        "Description": "Product and service group. Source: https://www.vermeergp.com/"
+      },
+      {
+        "attributes": {
+          "type": "ProductComponentGroup",
+          "url": "/services/data/v66.0/sobjects/ProductComponentGroup/0y7Ws0000009ZoMIAU"
+        },
+        "Id": "0y7Ws0000009ZoMIAU",
+        "Name": "Consulting",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ParentGroupId": null,
+        "MinBundleComponents": null,
+        "MaxBundleComponents": null,
+        "Sequence": 20,
+        "Code": "PCG-QB-TRAINING",
+        "Description": "Product and service group. Source: https://www.vermeergp.com/"
+      },
+      {
+        "attributes": {
+          "type": "ProductComponentGroup",
+          "url": "/services/data/v66.0/sobjects/ProductComponentGroup/0y7Ws0000009ZoKIAU"
+        },
+        "Id": "0y7Ws0000009ZoKIAU",
+        "Name": "Customer Support",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ParentGroupId": null,
+        "MinBundleComponents": null,
+        "MaxBundleComponents": null,
+        "Sequence": 30,
+        "Code": "PCG-QB-SERVICES",
+        "Description": "Product and service group. Source: https://www.vermeergp.com/"
+      },
+      {
+        "attributes": {
+          "type": "ProductComponentGroup",
+          "url": "/services/data/v66.0/sobjects/ProductComponentGroup/0y7Ws0000009ZoLIAU"
+        },
+        "Id": "0y7Ws0000009ZoLIAU",
+        "Name": "Enterprise Services",
+        "ParentProductId": "01tWs00000CJATPIA5",
+        "ParentGroupId": null,
+        "MinBundleComponents": null,
+        "MaxBundleComponents": null,
+        "Sequence": 40,
+        "Code": "PCG-QB-MAINT",
+        "Description": "Product and service group. Source: https://www.vermeergp.com/"
+      }
+    ],
+    "totalSize": 5,
+    "done": true
+  },
+  "warnings": []
+}

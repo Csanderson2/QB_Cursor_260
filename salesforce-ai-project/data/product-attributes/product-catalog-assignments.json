@@ -1,0 +1,50 @@
+{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "ProductCategoryProduct",
+          "url": "/services/data/v66.0/sobjects/ProductCategoryProduct/0ZRWs000000qpzKOAQ"
+        },
+        "Id": "0ZRWs000000qpzKOAQ",
+        "ProductId": "01tWs00000CJAT0IAP",
+        "ProductCategoryId": "0ZGWs000000sQgmOAE",
+        "CatalogId": "0ZSWs000000pnGPOAY"
+      },
+      {
+        "attributes": {
+          "type": "ProductCategoryProduct",
+          "url": "/services/data/v66.0/sobjects/ProductCategoryProduct/0ZRWs000000qpzLOAQ"
+        },
+        "Id": "0ZRWs000000qpzLOAQ",
+        "ProductId": "01tWs00000CJAT1IAP",
+        "ProductCategoryId": "0ZGWs000000sQgmOAE",
+        "CatalogId": "0ZSWs000000pnGPOAY"
+      },
+      {
+        "attributes": {
+          "type": "ProductCategoryProduct",
+          "url": "/services/data/v66.0/sobjects/ProductCategoryProduct/0ZRWs000000qpzMOAQ"
+        },
+        "Id": "0ZRWs000000qpzMOAQ",
+        "ProductId": "01tWs00000CJAT2IAP",
+        "ProductCategoryId": "0ZGWs000000sQgmOAE",
+        "CatalogId": "0ZSWs000000pnGPOAY"
+      },
+      {
+        "attributes": {
+          "type": "ProductCategoryProduct",
+          "url": "/services/data/v66.0/sobjects/ProductCategoryProduct/0ZRWs000000qpzNOAQ"
+        },
+        "Id": "0ZRWs000000qpzNOAQ",
+        "ProductId": "01tWs00000CJAT3IAP",
+        "ProductCategoryId": "0ZGWs000000sQgmOAE",
+        "CatalogId": "0ZSWs000000pnGPOAY"
+      }
+    ],
+    "totalSize": 4,
+    "done": true
+  },
+  "warnings": []
+}

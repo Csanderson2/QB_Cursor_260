@@ -1,0 +1,150 @@
+{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJASzIAP"
+        },
+        "Id": "01tWs00000CJASzIAP",
+        "Name": "Business Solutions",
+        "ProductCode": "QB-API",
+        "Description": null
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAT4IAP"
+        },
+        "Id": "01tWs00000CJAT4IAP",
+        "Name": "Consulting",
+        "ProductCode": "QB-API-REQT",
+        "Description": "QuantumBit API Experience Hub enables you to create vibrant ecosystems and grow engagement for your API products"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAT5IAP"
+        },
+        "Id": "01tWs00000CJAT5IAP",
+        "Name": "Customer Support",
+        "ProductCode": "QB-AUT-CRED",
+        "Description": "Your QuantumBit Automation subscription plan includes a quota of Automation QB Credits that you can use with QB RPA, QB Orchestrator, or a combination of both products. As you use processes to create automations, your total credit quota is depleted. 1 QB Automation Credit = 2 RPA Bot Minutes, 1 QB Automation Credit = 100 RPA API Calls, 1 QB Automation Credit = 50 Orchestrator Tasks"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAT9IAP"
+        },
+        "Id": "01tWs00000CJAT9IAP",
+        "Name": "Enterprise Services",
+        "ProductCode": "QB-BDL-SRVC",
+        "Description": "Custom Implementation managed by in-house professional services, charged on a Time and Material basis."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJATPIA5"
+        },
+        "Id": "01tWs00000CJATPIA5",
+        "Name": "Account Management",
+        "ProductCode": "QB-COMPLETE",
+        "Description": "Product and service names from source material. Source: https://www.vermeergp.com/"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJATSIA5"
+        },
+        "Id": "01tWs00000CJATSIA5",
+        "Name": "Implementation",
+        "ProductCode": "QB-DB",
+        "Description": "QuantumBit Database is a usage based database option.  This product SKU includes all of the various consumption options and their corresponding rate charge plans."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJATgIAP"
+        },
+        "Id": "01tWs00000CJATgIAP",
+        "Name": "Maintenance Plans",
+        "ProductCode": "QB-SRV-OG-PSH",
+        "Description": "Professional services option to be priced on a per-day basis."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAThIAP"
+        },
+        "Id": "01tWs00000CJAThIAP",
+        "Name": "Operations Support",
+        "ProductCode": "QB-SRV-SOW",
+        "Description": "Implementation managed by in-house professional services with an agreed upon scope of work."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJATkIAP"
+        },
+        "Id": "01tWs00000CJATkIAP",
+        "Name": "Product Solutions",
+        "ProductCode": "QB-SUPP-2000",
+        "Description": "Upgrade, Bug Fixes, and Patched for Perpetual Licenses. Early Access to BETA Releases. Upgrade and Patch Assistance. 20% of Licensing"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJATlIAP"
+        },
+        "Id": "01tWs00000CJATlIAP",
+        "Name": "Professional Services",
+        "ProductCode": "QB-TRN-ESSNTLS",
+        "Description": "With our Essentials Training, you'll get access to live webinars, self-paced learning modules, and powerful analysis tools."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJATmIAP"
+        },
+        "Id": "01tWs00000CJATmIAP",
+        "Name": "Project Management",
+        "ProductCode": "QB-TRN-FUND",
+        "Description": "With our Fundamentals Training you will read, watch videos, and participate in activities aimed to give hands-on experience with the basics of the tool."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAUZIA5"
+        },
+        "Id": "01tWs00000CJAUZIA5",
+        "Name": "Quality Assurance",
+        "ProductCode": "QB-API-MGMT",
+        "Description": "Increase productivity by managing all your APIs and microservices from one place."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAUaIAP"
+        },
+        "Id": "01tWs00000CJAUaIAP",
+        "Name": "Support Services",
+        "ProductCode": "QB-FLO-STRT",
+        "Description": "QuantumBit apps process messages and other parts of QB events through components, connectors, and modules that are set up within the scope of Flow and Subflow components within an app."
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tWs00000CJAUbIAP"
+        },
+        "Id": "01tWs00000CJAUbIAP",
+        "Name": "Technical Services",
+        "ProductCode": "QB-MSG-STRT",
+        "Description": "QB Sync is a multi-tenant, cloud-based message queuing service for exchanging data asynchronously between your applications. The QB sync messaging broker enables applications to communicate by publishing a QB message to a queue so that another app can consume the message."
+      }
+    ],
+    "totalSize": 14,
+    "done": true
+  },
+  "warnings": []
+}
